@@ -1,0 +1,97 @@
+Quarter,Sector,Revenue_M_AED,Period
+Q1-2019,Hospitality,1506.6,Pre-COVID
+Q2-2019,Hospitality,1713.3,Pre-COVID
+Q3-2019,Hospitality,1509.6,Pre-COVID
+Q4-2019,Hospitality,1710.4,Pre-COVID
+Q1-2020,Hospitality,607.3,COVID
+Q2-2020,Hospitality,295.6,COVID
+Q3-2020,Hospitality,504.0,COVID
+Q4-2020,Hospitality,791.2,COVID
+Q1-2021,Hospitality,860.4,Recovery
+Q2-2021,Hospitality,1161.8,Recovery
+Q3-2021,Hospitality,1313.8,Recovery
+Q4-2021,Hospitality,1340.9,Recovery
+Q1-2022,Hospitality,1432.2,Post-COVID
+Q2-2022,Hospitality,1573.1,Post-COVID
+Q3-2022,Hospitality,1567.3,Post-COVID
+Q4-2022,Hospitality,1737.9,Post-COVID
+Q1-2019,Retail,1234.3,Pre-COVID
+Q2-2019,Retail,1393.3,Pre-COVID
+Q3-2019,Retail,1374.5,Pre-COVID
+Q4-2019,Retail,1552.3,Pre-COVID
+Q1-2020,Retail,881.9,COVID
+Q2-2020,Retail,663.6,COVID
+Q3-2020,Retail,863.7,COVID
+Q4-2020,Retail,1000.6,COVID
+Q1-2021,Retail,1109.5,Recovery
+Q2-2021,Retail,1111.1,Recovery
+Q3-2021,Retail,1275.3,Recovery
+Q4-2021,Retail,1358.2,Recovery
+Q1-2022,Retail,1364.9,Post-COVID
+Q2-2022,Retail,1437.0,Post-COVID
+Q3-2022,Retail,1540.3,Post-COVID
+Q4-2022,Retail,1540.3,Post-COVID
+Q1-2019,Aviation,810.5,Pre-COVID
+Q2-2019,Aviation,930.9,Pre-COVID
+Q3-2019,Aviation,942.7,Pre-COVID
+Q4-2019,Aviation,865.4,Pre-COVID
+Q1-2020,Aviation,266.7,COVID
+Q2-2020,Aviation,128.4,COVID
+Q3-2020,Aviation,203.4,COVID
+Q4-2020,Aviation,341.9,COVID
+Q1-2021,Aviation,432.3,Recovery
+Q2-2021,Aviation,570.8,Recovery
+Q3-2021,Aviation,704.9,Recovery
+Q4-2021,Aviation,706.8,Recovery
+Q1-2022,Aviation,803.2,Post-COVID
+Q2-2022,Aviation,807.2,Post-COVID
+Q3-2022,Aviation,832.5,Post-COVID
+Q4-2022,Aviation,899.6,Post-COVID
+Q1-2019,Real Estate,1034.4,Pre-COVID
+Q2-2019,Real Estate,1165.8,Pre-COVID
+Q3-2019,Real Estate,1224.1,Pre-COVID
+Q4-2019,Real Estate,1190.1,Pre-COVID
+Q1-2020,Real Estate,900.0,COVID
+Q2-2020,Real Estate,816.8,COVID
+Q3-2020,Real Estate,882.8,COVID
+Q4-2020,Real Estate,919.0,COVID
+Q1-2021,Real Estate,1003.6,Recovery
+Q2-2021,Real Estate,1081.1,Recovery
+Q3-2021,Real Estate,1172.6,Recovery
+Q4-2021,Real Estate,1196.7,Recovery
+Q1-2022,Real Estate,1188.6,Post-COVID
+Q2-2022,Real Estate,1189.8,Post-COVID
+Q3-2022,Real Estate,1252.7,Post-COVID
+Q4-2022,Real Estate,1287.2,Post-COVID
+Q1-2019,Healthcare,976.8,Pre-COVID
+Q2-2019,Healthcare,1049.7,Pre-COVID
+Q3-2019,Healthcare,909.6,Pre-COVID
+Q4-2019,Healthcare,984.9,Pre-COVID
+Q1-2020,Healthcare,1186.6,COVID
+Q2-2020,Healthcare,1487.6,COVID
+Q3-2020,Healthcare,1364.2,COVID
+Q4-2020,Healthcare,1332.6,COVID
+Q1-2021,Healthcare,1294.7,Recovery
+Q2-2021,Healthcare,1153.4,Recovery
+Q3-2021,Healthcare,1143.6,Recovery
+Q4-2021,Healthcare,1104.4,Recovery
+Q1-2022,Healthcare,1053.2,Post-COVID
+Q2-2022,Healthcare,1074.7,Post-COVID
+Q3-2022,Healthcare,1036.1,Post-COVID
+Q4-2022,Healthcare,977.1,Post-COVID
+Q1-2019,Technology,665.8,Pre-COVID
+Q2-2019,Technology,673.5,Pre-COVID
+Q3-2019,Technology,747.8,Pre-COVID
+Q4-2019,Technology,754.4,Pre-COVID
+Q1-2020,Technology,805.1,COVID
+Q2-2020,Technology,875.8,COVID
+Q3-2020,Technology,885.1,COVID
+Q4-2020,Technology,967.6,COVID
+Q1-2021,Technology,986.0,Recovery
+Q2-2021,Technology,1025.2,Recovery
+Q3-2021,Technology,1091.0,Recovery
+Q4-2021,Technology,1102.9,Recovery
+Q1-2022,Technology,1180.2,Post-COVID
+Q2-2022,Technology,1202.5,Post-COVID
+Q3-2022,Technology,1250.8,Post-COVID
+Q4-2022,Technology,1287.1,Post-COVID
